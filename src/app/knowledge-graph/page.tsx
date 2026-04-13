@@ -3,6 +3,7 @@ import { nodeTypes, edgeTypes, kgSummary } from "@/lib/data";
 import HorizontalBarChart from "@/components/HorizontalBarChart";
 import DonutChart from "@/components/DonutChart";
 import StatCard from "@/components/StatCard";
+import InteractiveGraph from "@/components/InteractiveGraph";
 
 export default function KnowledgeGraphPage() {
   return (
@@ -166,6 +167,27 @@ export default function KnowledgeGraphPage() {
             </div>
           ))}
         </div>
+      </section>
+
+      {/* ── Interactive Explorer ── */}
+      <section className="mt-16">
+        <div className="mb-6">
+          <h2 className="text-xs font-semibold uppercase tracking-widest text-slate-500 mb-2">
+            Interactive Explorer
+          </h2>
+          <h3 className="text-2xl font-bold text-white mb-2">
+            Explore the Knowledge Graph
+          </h3>
+          <p className="text-slate-400 text-sm max-w-2xl">
+            A curated subgraph covering all 8 node types and all 7 relationship
+            types from ToxicoKG.
+            <span className="text-slate-300"> Click any node</span> to inspect
+            its details, source database, and direct connections. Use the type
+            filters to focus on specific entity classes. Scroll to zoom · Drag
+            to pan · Drag nodes to rearrange.
+          </p>
+        </div>
+        <InteractiveGraph />
       </section>
     </div>
   );
