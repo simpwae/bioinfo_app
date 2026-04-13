@@ -8,13 +8,13 @@ Deployed on Vercel: **[your-url-here.vercel.app]**
 
 ## What's Inside
 
-| Page | Description |
-|------|-------------|
-| Overview | Key stats: 128,558 nodes, 1,640,697 edges, pipeline summary, validation summary |
-| Pipeline | 6-stage build pipeline with scripts and outputs |
-| Data Sources | All 10 integrated databases with record counts and contributions |
-| Knowledge Graph | Node/edge type breakdowns with interactive charts |
-| Validation | 7-check automated validation report (6 PASS, 1 WARN, 0 FAIL) |
+| Page            | Description                                                                     |
+| --------------- | ------------------------------------------------------------------------------- |
+| Overview        | Key stats: 128,558 nodes, 1,640,697 edges, pipeline summary, validation summary |
+| Pipeline        | 6-stage build pipeline with scripts and outputs                                 |
+| Data Sources    | All 10 integrated databases with record counts and contributions                |
+| Knowledge Graph | Node/edge type breakdowns with interactive charts                               |
+| Validation      | 7-check automated validation report (6 PASS, 1 WARN, 0 FAIL)                    |
 
 ## Tech Stack
 
@@ -42,6 +42,7 @@ Open [http://localhost:3000](http://localhost:3000).
 ## Data
 
 All data shown is derived directly from the pipeline output files:
+
 - `output/toxicokg_summary.json`
 - `output/validation_report.txt`
 - `output/toxicokg_nodes.csv` (128,558 rows)
